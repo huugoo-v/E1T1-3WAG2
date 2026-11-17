@@ -14,6 +14,7 @@ body {
   background: #f0fbfc;
   color: #161922;
   font-family: system-ui, Arial, sans-serif;
+  height: 100vh;
 }
 body::before {
     content: "";
@@ -35,6 +36,13 @@ body::before {
     
 }
 
+#loginForm {
+   position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10; /* Asegura que quede sobre el fondo */
+}
 a {
   color: #1a74bb;
   text-decoration: none;
@@ -57,17 +65,15 @@ header {
 
 header::before {
   /* cuadrado azul "FP", sin HTML extra */
-  content: "FP";
-  display: grid;
-  place-items: center;
+  content: "";
+  display: inline-block;
   width: 40px;
   height: 40px;
   margin-right: 20px;
-  background: #00bec4;
-  border-radius: 10px;
-  color: #00335f;
-  font-size: 15px;
-  font-weight: bold;
+  background-image: url('../img/Logotipo_abstracto_de_gota_orgánica-removebg-preview.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 header a {
@@ -95,6 +101,12 @@ form {
   border: 1px solid #cfeaec;
   border-radius: 14px;  
   
+}
+
+div #loginForm {
+      display: flex;
+    flex-wrap: wrap;
+    align-content: center;
 }
 
 input,
@@ -705,7 +717,9 @@ a.gela-txartela {
   }
 }
 
-h1,
+h1{
+color:#e1f5f6;
+}
 h2,
 h3 {
   color: #00335f;
